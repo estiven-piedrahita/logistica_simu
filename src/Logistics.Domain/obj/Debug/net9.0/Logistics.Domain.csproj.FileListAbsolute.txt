@@ -1,0 +1,11 @@
+/home/duvan/Documents/simulacro-c#/src/Logistics.Domain/bin/Debug/net9.0/Logistics.Domain.deps.json
+/home/duvan/Documents/simulacro-c#/src/Logistics.Domain/bin/Debug/net9.0/Logistics.Domain.dll
+/home/duvan/Documents/simulacro-c#/src/Logistics.Domain/bin/Debug/net9.0/Logistics.Domain.pdb
+/home/duvan/Documents/simulacro-c#/src/Logistics.Domain/obj/Debug/net9.0/Logistics.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/duvan/Documents/simulacro-c#/src/Logistics.Domain/obj/Debug/net9.0/Logistics.Domain.AssemblyInfoInputs.cache
+/home/duvan/Documents/simulacro-c#/src/Logistics.Domain/obj/Debug/net9.0/Logistics.Domain.AssemblyInfo.cs
+/home/duvan/Documents/simulacro-c#/src/Logistics.Domain/obj/Debug/net9.0/Logistics.Domain.csproj.CoreCompileInputs.cache
+/home/duvan/Documents/simulacro-c#/src/Logistics.Domain/obj/Debug/net9.0/Logistics.Domain.dll
+/home/duvan/Documents/simulacro-c#/src/Logistics.Domain/obj/Debug/net9.0/refint/Logistics.Domain.dll
+/home/duvan/Documents/simulacro-c#/src/Logistics.Domain/obj/Debug/net9.0/Logistics.Domain.pdb
+/home/duvan/Documents/simulacro-c#/src/Logistics.Domain/obj/Debug/net9.0/ref/Logistics.Domain.dll
